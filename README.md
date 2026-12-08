@@ -4,7 +4,7 @@
 
 Kuikly 由宿主统一选择版本；组件构建基线、允许范围及消费验证边界见[功能与平台差异](docs/功能与平台差异.md#kuikly-版本与宿主选择)。
 
-> 统一版本候选 `1.0.2`：Maven 与 iOS Git Pod（`native-1.0.2`）待发布；私有 OHPM 沿用已发布的 `1.0.2`，不重新构建或提交。已发布 Maven `1.0.1`、Git Pod `native-1.0.1` 与旧摘要保持不变；新候选构建、公开消费和设备验收分别留证。
+> 统一版本候选 `1.0.2`：Maven 与 iOS Git Pod（`native-1.0.2`）待发布；本轮私有 OHPM 为未发布 `1.0.3` 候选，最低 API20、target26，SDK/产物与消费另验。已发布 Maven `1.0.1`、Git Pod `native-1.0.1` 与旧摘要保持不变；新候选构建、公开消费和设备验收分别留证。
 
 组件构建最低基线为 Kuikly 2.29.1；允许范围、宿主选择及 2.30 消费边界见[功能与平台差异](docs/功能与平台差异.md#kuikly-版本与宿主选择)。带日期的历史结果不代替当前渠道验收。
 
@@ -36,9 +36,9 @@ Android、iOS 和 HarmonyOS 的单个短音效播放器，支持 HTTPS 预加载
 | --- | --- |
 | `sound-core` | Android API 24+ / iOS（建议宿主 iOS 14+）；`SoundPlayer` / `SoundState` 和原生实现 |
 | `sound-kuikly` | Android/iOS/OHOS Kotlin Module、Android receiver；Kuikly `2.29.1-2.0.21-ohos` |
-| `@gycrosskit/sound` | HarmonyOS HAR，兼容 API 22；ArkTS 播放器与 Kuikly Renderer Module |
+| `@gycrosskit/sound` | HarmonyOS HAR候选，最低兼容 API20、target26；ArkTS 播放器与 Kuikly Renderer Module |
 
-KMP 基线为 OpenHarmony Kotlin `2.2.21-1.0.0` / JDK 21 / Gradle 8.11.1 / AGP 8.10.1，coroutines `1.10.2-1.0.0`、Ktor `3.3.3-1.1.0-04`。iOS 编译/链接需 macOS / Xcode。Core 的 OHOS 变体仅提供公共契约，实际播放需原生 HAR。HAR 使用 API 26 SDK 构建，API 22 真机兼容尚未验收。
+KMP 基线为 OpenHarmony Kotlin `2.2.21-1.0.0` / JDK 21 / Gradle 8.11.1 / AGP 8.10.1，coroutines `1.10.2-1.0.0`、Ktor `3.3.3-1.1.0-04`。iOS 编译/链接需 macOS / Xcode。Core 的 OHOS 变体仅提供公共契约，实际播放需原生 HAR。HAR 使用 API 26 SDK 构建，API20 SDK产物与真机兼容尚未验收。
 
 ## 安装
 
@@ -74,13 +74,13 @@ kotlin {
 }
 ```
 
-HarmonyOS 原生宿主通过私有 OHPM 安装精确版本 `1.0.2`，以对应 Registry 查询和 Jenkins 回执为准：
+HarmonyOS 原生宿主通过私有 OHPM 安装精确版本 `1.0.3` 候选（尚未发布），以对应 Registry 查询和 Jenkins 回执为准：
 
 ```sh
-ohpm install @gycrosskit/sound@1.0.2
+ohpm install @gycrosskit/sound@1.0.3
 ```
 
-插件仓库、Kuikly 依赖及注册见[接入指南](docs/接入指南.md)。本轮仅补齐 Maven/Git Pod `1.0.2`，HAR 沿用既有版本。
+插件仓库、Kuikly 依赖及注册见[接入指南](docs/接入指南.md)。Maven/Git Pod 的现有 `1.0.2` 候选保持不变；本轮只调整 HAR 最低版本并发布 `1.0.3`。
 
 ## 快速使用
 

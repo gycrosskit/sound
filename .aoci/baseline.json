@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-11-19T08:47:14Z",
-  "updated_at": "2026-11-19T09:07:33Z",
+  "updated_at": "2026-12-08T03:03:12Z",
   "files": {
     ".gitattributes": {
       "role": "index",
@@ -23,9 +23,9 @@
     },
     "CHANGELOG.md": {
       "role": "index",
-      "sha256": "2e35fcb8e508627fa5a92ae5eb1a09a7abb84414374a9eda126b9a49769643e3",
-      "size": 2546,
-      "normalized_sha256": "2e35fcb8e508627fa5a92ae5eb1a09a7abb84414374a9eda126b9a49769643e3"
+      "sha256": "7ca4d97616b804887a39af85907f8558db610c226546ea2f451fde492302ab29",
+      "size": 2924,
+      "normalized_sha256": "7ca4d97616b804887a39af85907f8558db610c226546ea2f451fde492302ab29"
     },
     "GYCSound.podspec": {
       "role": "index",
@@ -41,9 +41,9 @@
     },
     "README.md": {
       "role": "index",
-      "sha256": "2ef949b6e95c7441f7bb96956b213c2c18f0215a535bdef1464a38a17cac349d",
-      "size": 8310,
-      "normalized_sha256": "2ef949b6e95c7441f7bb96956b213c2c18f0215a535bdef1464a38a17cac349d"
+      "sha256": "f7c20f42130e0eb6752a0d7ac42fba78ba41e21c21eabc1900b5b13dbf25f3ba",
+      "size": 8442,
+      "normalized_sha256": "f7c20f42130e0eb6752a0d7ac42fba78ba41e21c21eabc1900b5b13dbf25f3ba"
     },
     "VERIFICATION.md": {
       "role": "index",
@@ -53,9 +53,9 @@
     },
     "aoci.code.txt": {
       "role": "index",
-      "sha256": "a553bb0f118bbe9dc96cd10c4b0ffef3b470f13bd603bb9a1426147671742fa1",
-      "size": 26268,
-      "normalized_sha256": "a553bb0f118bbe9dc96cd10c4b0ffef3b470f13bd603bb9a1426147671742fa1"
+      "sha256": "870f224d5924519dad5b49108a21a5eb6731d975918d518de8279a4737101a93",
+      "size": 26207,
+      "normalized_sha256": "870f224d5924519dad5b49108a21a5eb6731d975918d518de8279a4737101a93"
     },
     "aoci.meta.txt": {
       "role": "index",
@@ -89,9 +89,9 @@
     },
     "docs/功能与平台差异.md": {
       "role": "index",
-      "sha256": "36544abc59266ebd0215225796cb59ff20d2a25f288b5217d8a6a0476e11e59e",
-      "size": 12612,
-      "normalized_sha256": "36544abc59266ebd0215225796cb59ff20d2a25f288b5217d8a6a0476e11e59e"
+      "sha256": "5183ac492f1bf40be7097932ed004a483cdc7a34910f3485af2a78ae038cb747",
+      "size": 12682,
+      "normalized_sha256": "5183ac492f1bf40be7097932ed004a483cdc7a34910f3485af2a78ae038cb747"
     },
     "docs/完整源码审查.md": {
       "role": "index",
@@ -101,15 +101,15 @@
     },
     "docs/开发与验证.md": {
       "role": "index",
-      "sha256": "1aba488fe7c1220d72cf02e3480ae6a2665d416b439a88c42bd302fe267775bd",
-      "size": 8941,
-      "normalized_sha256": "1aba488fe7c1220d72cf02e3480ae6a2665d416b439a88c42bd302fe267775bd"
+      "sha256": "852b121a96f71ca816698b54088d9c8fd42dfd41da0d7a37472724cedf6ec80c",
+      "size": 9328,
+      "normalized_sha256": "852b121a96f71ca816698b54088d9c8fd42dfd41da0d7a37472724cedf6ec80c"
     },
     "docs/接入指南.md": {
       "role": "index",
-      "sha256": "890f68345bfe6a3a74c07a32b0a9d9ba41a8a11b5a7185f038a397ea732af4c2",
-      "size": 12596,
-      "normalized_sha256": "890f68345bfe6a3a74c07a32b0a9d9ba41a8a11b5a7185f038a397ea732af4c2"
+      "sha256": "3621b32672ec79fd83d5d3a5417507300d7d704a71db0605bf3d030a586a4731",
+      "size": 12627,
+      "normalized_sha256": "3621b32672ec79fd83d5d3a5417507300d7d704a71db0605bf3d030a586a4731"
     },
     "docs/跨端行为候选.md": {
       "role": "index",
@@ -178,9 +178,9 @@
     },
     "ohos/build-profile.json5": {
       "role": "index",
-      "sha256": "d572c2ac378fbadca258d12de7d47e1673b8d8215ceb8d9e22ccb1e7407e7f1d",
+      "sha256": "ae4bd8d6b76f108acafc7881d8c2e1ed767c5d43daf1214a8a19c31a673dc8c5",
       "size": 333,
-      "normalized_sha256": "d572c2ac378fbadca258d12de7d47e1673b8d8215ceb8d9e22ccb1e7407e7f1d"
+      "normalized_sha256": "ae4bd8d6b76f108acafc7881d8c2e1ed767c5d43daf1214a8a19c31a673dc8c5"
     },
     "ohos/hvigor/hvigor-config.json5": {
       "role": "index",
@@ -202,9 +202,9 @@
     },
     "ohos/sound-native/CHANGELOG.md": {
       "role": "index",
-      "sha256": "0743523ccacd58cdd6c98bc9fd277bead638b89f2ba02b5b3c4b70e59a6d8e10",
-      "size": 1424,
-      "normalized_sha256": "0743523ccacd58cdd6c98bc9fd277bead638b89f2ba02b5b3c4b70e59a6d8e10"
+      "sha256": "7f613e55e508a8f646259cc8e0f2cbae1cbbe6e471febdb700739d8d21a8e2f0",
+      "size": 1802,
+      "normalized_sha256": "7f613e55e508a8f646259cc8e0f2cbae1cbbe6e471febdb700739d8d21a8e2f0"
     },
     "ohos/sound-native/Index.ets": {
       "role": "index",
@@ -220,9 +220,9 @@
     },
     "ohos/sound-native/README.md": {
       "role": "index",
-      "sha256": "63c2a3cac6a4d2391316981dce0d8d453e9b46df62dfed63e9ebde485f6fc753",
-      "size": 570,
-      "normalized_sha256": "63c2a3cac6a4d2391316981dce0d8d453e9b46df62dfed63e9ebde485f6fc753"
+      "sha256": "3b8d6730608aade6c5dd85365316c122fe328c171c429fdf94afb953a00f82a1",
+      "size": 589,
+      "normalized_sha256": "3b8d6730608aade6c5dd85365316c122fe328c171c429fdf94afb953a00f82a1"
     },
     "ohos/sound-native/build-profile.json5": {
       "role": "index",
@@ -238,9 +238,9 @@
     },
     "ohos/sound-native/oh-package.json5": {
       "role": "index",
-      "sha256": "951558a5a75de3b428998f5a6ffbee94f04dae62fd861b2a1481e2edba680e9f",
+      "sha256": "f259abc6cdd49c47388fd81b5b044a152b8755ec9e10d9e93ad4fe703ecda664",
       "size": 387,
-      "normalized_sha256": "951558a5a75de3b428998f5a6ffbee94f04dae62fd861b2a1481e2edba680e9f"
+      "normalized_sha256": "f259abc6cdd49c47388fd81b5b044a152b8755ec9e10d9e93ad4fe703ecda664"
     },
     "ohos/sound-native/src/main/ets/SoundModule.ets": {
       "role": "index",
@@ -550,9 +550,9 @@
     },
     "verification-har/build-profile.json5": {
       "role": "index",
-      "sha256": "45c4593854375ba880a36f87fe335660a302e7bd16d0e6ac8cb0d7bc5296bf0d",
+      "sha256": "4bdb6b242b16adfc7d072908862f3504bf93019b6bf9ea6d98f2c5261de4214e",
       "size": 337,
-      "normalized_sha256": "45c4593854375ba880a36f87fe335660a302e7bd16d0e6ac8cb0d7bc5296bf0d"
+      "normalized_sha256": "4bdb6b242b16adfc7d072908862f3504bf93019b6bf9ea6d98f2c5261de4214e"
     },
     "verification-har/consumer/Index.ets": {
       "role": "index",

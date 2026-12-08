@@ -4,10 +4,10 @@
 .gitattributes[FV4T]: F:统一文本LF检出以保持AOCI原始摘要跨平台一致 | R:- | A:- | S:二进制保持原字节
 .gitignore[FV4T]: F:排除构建缓存、本机配置及CI下发脚本 | R:- | A:- | S:-
 AGENTS.md[SQ7L]: F:约束短音效准备播放释放的generation归属并定义AOCI认知维护合同 | R:code:sound-core/src/commonMain/kotlin/io/github/gycrosskit/sound/SoundPlayer.kt | A:- | S:旧prepared、seek、timeout和fallback不得复活旧播放或关闭新资源；REMOTE_READY不证明完整下载
-CHANGELOG.md[SV3T]: F:按版本记录原生预缓冲、线程及释放修复和渠道候选边界 | R:- | A:- | S:历史Tag、摘要与原生渠道不因候选声明重发
+CHANGELOG.md[SV3T]: F:按精确版本标题记录播放修复与API20 HAR候选边界 | R:- | A:- | S:其他渠道及历史制品不随HAR候选重发
 GYCSound.podspec[FV6T]: F:定义GYCSound的iOS Kuikly receiver源码与Renderer允许范围 | R:code:ios/Sources/GYCSoundKuikly/GycSoundModule.swift | A:GYCSound/Kuikly | S:native-版本Tag获取源码，最低iOS14，宿主导出既有handler不带第二份runtime
 LICENSE[SS2M]: F:规定组件Apache2许可、分发条件和免责条款 | R:- | A:- | S:-
-README.md[SH7S]: F:提供短音效能力、安装和最小使用入口并链接AOCI与平台合同 | R:code:sound-core/src/commonMain/kotlin/io/github/gycrosskit/sound/SoundPlayer.kt,code:docs/功能与平台差异.md | A:- | S:prepare不自动播放，预缓冲不保证离线缓存；release永久关闭，后台调用以RELEASED确认原生执行
+README.md[SH7S]: F:提供短音效安装与用法及独立API20 HAR候选边界 | R:code:sound-core/src/commonMain/kotlin/io/github/gycrosskit/sound/SoundPlayer.kt,code:docs/功能与平台差异.md | A:- | S:prepare不播放，预缓冲不保证离线；release永久关闭，设备音频另验
 VERIFICATION.md[SQ3M]: F:保存2026年9月本地编译、替身行为及独立产物消费历史记录 | R:- | A:- | S:仅对应原时点，真实扬声器和业务行为独立验收
 build.gradle.kts[FV6T]: F:固定厂商Kotlin与AGP并统一Maven组、版本和Apache许可 | R:- | A:GROUP,VERSION | S:默认1.0.2为源码候选，环境可覆盖
 gradle.properties[FV3T]: F:配置Gradle堆、UTF8、单worker与AndroidX | R:- | A:- | S:-
@@ -21,10 +21,10 @@ settings.gradle.kts[FV7T]: F:统一厂商工具链及依赖仓库并包含core�
 ===/Users/guoyang/.codex/worktrees/aoci-sound/sound/docs/===
 0.1.2远程发布验收.md[SV3M]: F:保存Android Main入口修复及0.1.2不可变发布消费历史证据 | R:- | A:- | S:HAR沿用旧版本，Robolectric不证明设备播放
 0.1.3远程发布验收.md[SV3S]: F:保存iOS Main入口与释放修复、0.1.3公开实物及消费者验收 | R:- | A:- | S:JitPack缺失SHA256/512 sidecar单独记限制，设备音频另验
-功能与平台差异.md[SH7L]: F:集中定义播放器准备重播释放、三端差异和实际验证范围 | R:code:sound-core/src/commonMain/kotlin/io/github/gycrosskit/sound/SoundPlayer.kt | A:- | S:宿主拥有业务开关和全局音频会话；原生资源映射保留，状态由SoundState单一提供
+功能与平台差异.md[SH7S]: F:定义播放器准备重播释放、三端差异与验证范围 | R:code:sound-core/src/commonMain/kotlin/io/github/gycrosskit/sound/SoundPlayer.kt | A:- | S:宿主持有业务开关和全局音频会话，状态仅由SoundState提供；API20为候选配置
 完整源码审查.md[SQ4M]: F:列出历史全部自有播放实现与公开调用链审查及未验收范围 | R:- | A:- | S:源码及Node替身结果不代算设备、网络或原生构建通过
-开发与验证.md[SQ6M]: F:提供音效生产编译、定向行为回归、打包和原生消费入口 | R:- | A:- | S:日常compile只构建生产目标，测试与独立消费按需另执行
-接入指南.md[SH7M]: F:说明工具链、平台资源映射、SoundModule及Native owner注册接线 | R:- | A:- | S:Maven、Pod、HAR分别安装与验收，handler从宿主已有Shared framework导出
+开发与验证.md[SQ6T]: F:提供生产编译、定向回归、HAR产物及独立消费验收入口 | R:- | A:- | S:SDK经受管入口调度；源码最低声明不能代验最终HAR或Registry消费
+接入指南.md[SH7S]: F:说明工具链、资源映射和SoundModule及Native owner接线 | R:- | A:- | S:Maven、Pod、HAR分别安装验收；handler由宿主已有Shared导出，HAR候选不升级其他渠道
 跨端行为候选.md[SH5T]: F:记录iOS改用AVPlayer网络预缓冲的设计与generation约束 | R:code:sound-core/src/iosMain/kotlin/io/github/gycrosskit/sound/IosSoundPlayer.kt | A:- | S:准备每50ms检查、READY每秒检查item，5秒deadline与notification并存，不新增完整下载缓存
 
 ===/Users/guoyang/.codex/worktrees/aoci-sound/sound/gradle/===
@@ -40,7 +40,7 @@ GycSoundModule.swift[IH8T]: F:为每Renderer创建宿主音效handler并在Main�
 app.json5[FV3T]: F:声明HAR工程演示应用包名和历史应用版本 | R:- | A:- | S:应用版本与OHPM包版本分别管理
 
 ===/Users/guoyang/.codex/worktrees/aoci-sound/sound/ohos/===
-build-profile.json5[FV5T]: F:绑定SoundNative模块与HarmonyOS产品SDK配置 | R:code:ohos/sound-native/build-profile.json5 | A:default产品 | S:target26.0.0，compatible6.0.2(22)，不能由接口API级别推断更低系统支持
+build-profile.json5[FV5T]: F:绑定SoundNative模块与最低API20的产品配置 | R:code:ohos/sound-native/build-profile.json5 | A:default产品 | S:target保留26.0.0，compatible为6.0.0(20)，实际产物另验
 hvigorfile.ts[FV3T]: F:注册根工程Hvigor appTasks | R:- | A:- | S:-
 oh-package.json5[FV3T]: F:声明Hvigor26根工程依赖容器 | R:- | A:- | S:-
 
@@ -48,13 +48,13 @@ oh-package.json5[FV3T]: F:声明Hvigor26根工程依赖容器 | R:- | A:- | S:-
 hvigor-config.json5[FV3T]: F:固定Hvigor26模型和默认运行配置 | R:- | A:- | S:-
 
 ===/Users/guoyang/.codex/worktrees/aoci-sound/sound/ohos/sound-native/===
-CHANGELOG.md[SV3T]: F:按HAR版本记录音频属性、重播seek和输入边界变化 | R:- | A:- | S:Android默认MEDIA与OHOS默认GAME差异保留
+CHANGELOG.md[SV3T]: F:按精确HAR版本标题记录最低API与音频重播变化 | R:- | A:- | S:API20候选保留Android MEDIA与OHOS GAME差异
 Index.ets[LH6T]: F:导出HAR原生播放器、状态和Kuikly Module | R:code:ohos/sound-native/src/main/ets/SoundPlayer.ets,code:ohos/sound-native/src/main/ets/SoundModule.ets | A:SoundPlayer,SoundState,SoundModule | S:-
 LICENSE[SS2M]: F:携带HAR分发所需Apache2许可文本 | R:- | A:- | S:-
-README.md[SH5T]: F:说明sound HAR精确安装与宿主rawfile职责及候选验收边界 | R:code:ohos/sound-native/src/main/ets/SoundPlayer.ets | A:@gycrosskit/sound@1.0.2 | S:精确Registry安装需另验
+README.md[SH5T]: F:说明API20 HAR候选精确安装与宿主rawfile职责 | R:code:ohos/sound-native/src/main/ets/SoundPlayer.ets | A:@gycrosskit/sound@1.0.3 | S:Registry精确消费与设备声音分别验收
 build-profile.json5[FV4T]: F:配置SoundNative为Stage模式HarmonyOS目标 | R:- | A:default目标 | S:-
 hvigorfile.ts[FV3T]: F:注册HAR模块Hvigor harTasks | R:- | A:- | S:-
-oh-package.json5[FV6T]: F:声明sound HAR版本、导出入口和Renderer允许范围 | R:code:ohos/sound-native/Index.ets | A:@gycrosskit/sound@1.0.2 | S:Renderer范围^2.29.1需宿主锁定实际版本
+oh-package.json5[FV6T]: F:声明sound HAR1.0.3版本、入口与Renderer允许范围 | R:code:ohos/sound-native/Index.ets | A:@gycrosskit/sound@1.0.3 | S:Renderer范围仍为^2.29.1，宿主须锁定实际版本
 
 ===/Users/guoyang/.codex/worktrees/aoci-sound/sound/ohos/sound-native/src/main/ets/===
 SoundModule.ets[IH8T]: F:按页面拥有SoundPlayer并桥接prepare/play/release和常驻准备回执 | R:code:ohos/sound-native/src/main/ets/SoundPlayer.ets | A:SoundModule.call,onDestroy | S:先校验JSON根、方法与参数类型；首次须宿主rawfile及UIAbility上下文，销毁后关闭回执资格并异步释放
@@ -164,7 +164,7 @@ OhosConsumer.kt[TH4T]: F:编译验证OHOS的SoundModule实现SoundPlayer公共�
 app.json5[FV3T]: F:声明独立HAR消费者工程应用身份 | R:- | A:- | S:-
 
 ===/Users/guoyang/.codex/worktrees/aoci-sound/sound/verification-har/===
-build-profile.json5[FV4T]: F:绑定SoundConsumerNative模块与target26/compatible22产品 | R:code:verification-har/consumer/build-profile.json5 | A:default产品 | S:-
+build-profile.json5[FV4T]: F:绑定SoundConsumerNative与target26兼容API20产品 | R:code:verification-har/consumer/build-profile.json5 | A:default产品 | S:本地HAR消费不证明Registry消费
 hvigorfile.ts[FV3T]: F:注册独立HAR消费者根appTasks | R:- | A:- | S:-
 oh-package.json5[FV3T]: F:声明独立本地HAR消费工程依赖容器 | R:- | A:- | S:-
 

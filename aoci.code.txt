@@ -4,7 +4,7 @@
 .gitattributes[FV4T]: F:统一文本LF检出以保持AOCI原始摘要跨平台一致 | R:- | A:- | S:二进制保持原字节
 .gitignore[FV4T]: F:排除构建缓存、本机配置及CI下发脚本 | R:- | A:- | S:-
 AGENTS.md[SQ7L]: F:约束短音效准备播放释放的generation归属并定义AOCI认知维护合同 | R:code:sound-core/src/commonMain/kotlin/io/github/gycrosskit/sound/SoundPlayer.kt | A:- | S:旧prepared、seek、timeout和fallback不得复活旧播放或关闭新资源；REMOTE_READY不证明完整下载
-CHANGELOG.md[SV3T]: F:按版本记录播放修复及API20 HAR候选和渠道边界 | R:- | A:- | S:历史Tag、摘要和其他渠道不随HAR候选重发
+CHANGELOG.md[SV3T]: F:按精确版本标题记录播放修复与API20 HAR候选边界 | R:- | A:- | S:其他渠道及历史制品不随HAR候选重发
 GYCSound.podspec[FV6T]: F:定义GYCSound的iOS Kuikly receiver源码与Renderer允许范围 | R:code:ios/Sources/GYCSoundKuikly/GycSoundModule.swift | A:GYCSound/Kuikly | S:native-版本Tag获取源码，最低iOS14，宿主导出既有handler不带第二份runtime
 LICENSE[SS2M]: F:规定组件Apache2许可、分发条件和免责条款 | R:- | A:- | S:-
 README.md[SH7S]: F:提供短音效安装与用法及独立API20 HAR候选边界 | R:code:sound-core/src/commonMain/kotlin/io/github/gycrosskit/sound/SoundPlayer.kt,code:docs/功能与平台差异.md | A:- | S:prepare不播放，预缓冲不保证离线；release永久关闭，设备音频另验
@@ -48,7 +48,7 @@ oh-package.json5[FV3T]: F:声明Hvigor26根工程依赖容器 | R:- | A:- | S:-
 hvigor-config.json5[FV3T]: F:固定Hvigor26模型和默认运行配置 | R:- | A:- | S:-
 
 ===/Users/guoyang/.codex/worktrees/aoci-sound/sound/ohos/sound-native/===
-CHANGELOG.md[SV3T]: F:记录HAR最低API和音频属性、重播及输入边界变化 | R:- | A:- | S:API20候选不改变Android默认MEDIA与OHOS默认GAME
+CHANGELOG.md[SV3T]: F:按精确HAR版本标题记录最低API与音频重播变化 | R:- | A:- | S:API20候选保留Android MEDIA与OHOS GAME差异
 Index.ets[LH6T]: F:导出HAR原生播放器、状态和Kuikly Module | R:code:ohos/sound-native/src/main/ets/SoundPlayer.ets,code:ohos/sound-native/src/main/ets/SoundModule.ets | A:SoundPlayer,SoundState,SoundModule | S:-
 LICENSE[SS2M]: F:携带HAR分发所需Apache2许可文本 | R:- | A:- | S:-
 README.md[SH5T]: F:说明API20 HAR候选精确安装与宿主rawfile职责 | R:code:ohos/sound-native/src/main/ets/SoundPlayer.ets | A:@gycrosskit/sound@1.0.3 | S:Registry精确消费与设备声音分别验收

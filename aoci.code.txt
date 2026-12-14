@@ -3,7 +3,7 @@
 ===/Users/guoyang/.codex/worktrees/aoci-sound/sound/===
 .gitattributes[FV4T]: F:统一文本LF检出以保持AOCI原始摘要跨平台一致 | R:- | A:- | S:二进制保持原字节
 .gitignore[FV4T]: F:排除构建缓存、本机配置及CI下发脚本 | R:- | A:- | S:-
-AGENTS.md[SQ7L]: F:约束短音效准备播放释放的generation归属并定义AOCI认知维护合同 | R:code:sound-core/src/commonMain/kotlin/io/github/gycrosskit/sound/SoundPlayer.kt | A:- | S:旧prepared、seek、timeout和fallback不得复活旧播放或关闭新资源；REMOTE_READY不证明完整下载
+AGENTS.md[SQ7T]: F:规定短音效播放代次和资源归属的审查边界及 AOCI 会话维护 | R:code:sound-core/src/commonMain/kotlin/io/github/gycrosskit/sound/SoundPlayer.kt | A:- | S:旧 prepared、seek、超时或回退不得复活旧播放或关闭新资源。REMOTE_READY 只表示可起播，不保证完整下载
 CHANGELOG.md[SV3T]: F:按精确版本标题记录播放修复与API20 HAR候选边界 | R:- | A:- | S:其他渠道及历史制品不随HAR候选重发
 GYCSound.podspec[FV6T]: F:定义GYCSound的iOS Kuikly receiver源码与Renderer允许范围 | R:code:ios/Sources/GYCSoundKuikly/GycSoundModule.swift | A:GYCSound/Kuikly | S:native-版本Tag获取源码，最低iOS14，宿主导出既有handler不带第二份runtime
 LICENSE[SS2M]: F:规定组件Apache2许可、分发条件和免责条款 | R:- | A:- | S:-

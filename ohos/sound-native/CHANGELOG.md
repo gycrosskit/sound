@@ -1,5 +1,9 @@
 # 更新记录
 
+## 1.0.4
+
+- HarmonyOS HAR 候选（未发布）。最低兼容版本调整为 HarmonyOS 5.0.2（API 14），目标版本统一为 API 22。API 14–18 不读取或传递 volumeMode，沿用系统音量策略。API 19 起保留宿主参数。
+
 ## 1.0.3 （HAR 候选，尚未发布）
 
 - 最低HarmonyOS兼容版本降至API20（6.0.0），生产与独立HAR消费者同步；target保持26.0.0。

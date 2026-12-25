@@ -1,5 +1,5 @@
 import { KRAny, KuiklyRenderBaseModule, KuiklyRenderCallback } from '@kuikly-open/render';
-import { SoundPlayer, SoundState } from './SoundPlayer';
+import { SoundPlayer, SoundState, copyRendererInfo } from './SoundPlayer';
 import { audio } from '@kit.AudioKit';
 
 interface SoundParams { url?: string; rawfile?: string; }
@@ -15,8 +15,7 @@ export class SoundModule extends KuiklyRenderBaseModule {
 
   constructor(rendererInfo: audio.AudioRendererInfo = { usage: audio.StreamUsage.STREAM_USAGE_GAME, rendererFlags: 0 }) {
     super();
-    this.rendererInfo = { usage: rendererInfo.usage, rendererFlags: rendererInfo.rendererFlags,
-      content: rendererInfo.content, volumeMode: rendererInfo.volumeMode };
+    this.rendererInfo = copyRendererInfo(rendererInfo);
   }
 
   syncMode(): boolean { return false; }

@@ -23,10 +23,12 @@ class Player {
   }
   async release() { this.released = true; }
 }
+const deviceInfo = { sdkApiVersion: 19 };
 const moduleExport = {};
 vm.runInNewContext(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText, {
   exports: moduleExport,
   require(name) {
+    if (name === '@kit.BasicServicesKit') return { deviceInfo };
     if (name === '@kit.MediaKit') return { media: { createAVPlayer: () => new Promise(resolve => pending.push(resolve)) } };
     if (name === '@kit.ArkTS') return { url: { URL: { parseURL: value => new URL(value) } } };
     if (name === '@kit.AudioKit') return { audio: { StreamUsage: { STREAM_USAGE_GAME: 1 } } };
@@ -52,6 +54,15 @@ vm.runInNewContext(ts.transpileModule(rendererSource, { compilerOptions: { modul
   },
 });
 const { SoundModule } = rendererExport;
+for (const api of [14, 18]) {
+  deviceInfo.sdkApiVersion = api;
+  const legacyInfo = { usage: 2, rendererFlags: 0, get volumeMode() { throw Error('API 19 only'); } };
+  const legacy = new SoundModule(legacyInfo);
+  assert.equal('volumeMode' in legacy.rendererInfo, false);
+  const player = new SoundPlayer({}, 'test.wav', () => {}, legacyInfo);
+  assert.equal('volumeMode' in player.rendererInfo, false);
+}
+deviceInfo.sdkApiVersion = 19;
 const settle = async () => { for (let i = 0; i < 24; i++) await Promise.resolve(); };
 const nextPlayer = async (player = new Player()) => { assert.ok(pending.length); pending.shift()(player); await settle(); return player; };
 (async () => {

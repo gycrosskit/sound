@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-11-19T08:47:14Z",
-  "updated_at": "2026-12-14T10:34:13Z",
+  "updated_at": "2026-12-24T12:12:30Z",
   "files": {
     ".gitattributes": {
       "role": "index",
@@ -23,9 +23,9 @@
     },
     "CHANGELOG.md": {
       "role": "index",
-      "sha256": "7ca4d97616b804887a39af85907f8558db610c226546ea2f451fde492302ab29",
-      "size": 2924,
-      "normalized_sha256": "7ca4d97616b804887a39af85907f8558db610c226546ea2f451fde492302ab29"
+      "sha256": "4394f45298d0c72e359482d210c04eb2d4fdb75a9c75fbdbe48a8bcc8aad5171",
+      "size": 3167,
+      "normalized_sha256": "4394f45298d0c72e359482d210c04eb2d4fdb75a9c75fbdbe48a8bcc8aad5171"
     },
     "GYCSound.podspec": {
       "role": "index",
@@ -41,9 +41,9 @@
     },
     "README.md": {
       "role": "index",
-      "sha256": "f7c20f42130e0eb6752a0d7ac42fba78ba41e21c21eabc1900b5b13dbf25f3ba",
-      "size": 8442,
-      "normalized_sha256": "f7c20f42130e0eb6752a0d7ac42fba78ba41e21c21eabc1900b5b13dbf25f3ba"
+      "sha256": "fca27c224e2cc43aa91091a2893065533c1d48f6396ac73092836b04dac6e8fb",
+      "size": 8533,
+      "normalized_sha256": "fca27c224e2cc43aa91091a2893065533c1d48f6396ac73092836b04dac6e8fb"
     },
     "VERIFICATION.md": {
       "role": "index",
@@ -53,9 +53,9 @@
     },
     "aoci.code.txt": {
       "role": "index",
-      "sha256": "466c4faea9d77d09e08693e29dfdbb9bebaa5329e4795db96ff454be1faf3518",
-      "size": 26222,
-      "normalized_sha256": "466c4faea9d77d09e08693e29dfdbb9bebaa5329e4795db96ff454be1faf3518"
+      "sha256": "f1159016ee6453c340d7186bc1f643eaf18e646e01ca78e4e5d6671368201da2",
+      "size": 26363,
+      "normalized_sha256": "f1159016ee6453c340d7186bc1f643eaf18e646e01ca78e4e5d6671368201da2"
     },
     "aoci.meta.txt": {
       "role": "index",
@@ -89,9 +89,9 @@
     },
     "docs/功能与平台差异.md": {
       "role": "index",
-      "sha256": "5183ac492f1bf40be7097932ed004a483cdc7a34910f3485af2a78ae038cb747",
-      "size": 12682,
-      "normalized_sha256": "5183ac492f1bf40be7097932ed004a483cdc7a34910f3485af2a78ae038cb747"
+      "sha256": "5c9b8ae1e2bf0986407ddce4cd57a1be986389e809eafe0c589b6f33002482bb",
+      "size": 12690,
+      "normalized_sha256": "5c9b8ae1e2bf0986407ddce4cd57a1be986389e809eafe0c589b6f33002482bb"
     },
     "docs/完整源码审查.md": {
       "role": "index",
@@ -101,15 +101,15 @@
     },
     "docs/开发与验证.md": {
       "role": "index",
-      "sha256": "852b121a96f71ca816698b54088d9c8fd42dfd41da0d7a37472724cedf6ec80c",
-      "size": 9328,
-      "normalized_sha256": "852b121a96f71ca816698b54088d9c8fd42dfd41da0d7a37472724cedf6ec80c"
+      "sha256": "fda827834c10db9e66e4b17adc6f692341af99afd4b489be015ed8d2af194d1b",
+      "size": 9336,
+      "normalized_sha256": "fda827834c10db9e66e4b17adc6f692341af99afd4b489be015ed8d2af194d1b"
     },
     "docs/接入指南.md": {
       "role": "index",
-      "sha256": "3621b32672ec79fd83d5d3a5417507300d7d704a71db0605bf3d030a586a4731",
-      "size": 12627,
-      "normalized_sha256": "3621b32672ec79fd83d5d3a5417507300d7d704a71db0605bf3d030a586a4731"
+      "sha256": "14a0c31a569708c4d460536f2296b77c6549cf1f44187d03af6f06fa222d6488",
+      "size": 12631,
+      "normalized_sha256": "14a0c31a569708c4d460536f2296b77c6549cf1f44187d03af6f06fa222d6488"
     },
     "docs/跨端行为候选.md": {
       "role": "index",
@@ -178,9 +178,9 @@
     },
     "ohos/build-profile.json5": {
       "role": "index",
-      "sha256": "ae4bd8d6b76f108acafc7881d8c2e1ed767c5d43daf1214a8a19c31a673dc8c5",
-      "size": 333,
-      "normalized_sha256": "ae4bd8d6b76f108acafc7881d8c2e1ed767c5d43daf1214a8a19c31a673dc8c5"
+      "sha256": "1fbde0a69123c718976daa74f66677669059547a3241c5efb9a42331f7032517",
+      "size": 336,
+      "normalized_sha256": "1fbde0a69123c718976daa74f66677669059547a3241c5efb9a42331f7032517"
     },
     "ohos/hvigor/hvigor-config.json5": {
       "role": "index",
@@ -202,9 +202,9 @@
     },
     "ohos/sound-native/CHANGELOG.md": {
       "role": "index",
-      "sha256": "7f613e55e508a8f646259cc8e0f2cbae1cbbe6e471febdb700739d8d21a8e2f0",
-      "size": 1802,
-      "normalized_sha256": "7f613e55e508a8f646259cc8e0f2cbae1cbbe6e471febdb700739d8d21a8e2f0"
+      "sha256": "eb3a223ae7e45778ffb5a0df7bdf58cb247a0e41d79124c31c4f29fe434d0bf5",
+      "size": 2045,
+      "normalized_sha256": "eb3a223ae7e45778ffb5a0df7bdf58cb247a0e41d79124c31c4f29fe434d0bf5"
     },
     "ohos/sound-native/Index.ets": {
       "role": "index",
@@ -220,9 +220,9 @@
     },
     "ohos/sound-native/README.md": {
       "role": "index",
-      "sha256": "3b8d6730608aade6c5dd85365316c122fe328c171c429fdf94afb953a00f82a1",
-      "size": 589,
-      "normalized_sha256": "3b8d6730608aade6c5dd85365316c122fe328c171c429fdf94afb953a00f82a1"
+      "sha256": "ecc9e90ab15269cbd8973e4adee0c66efed552b11280c8a44906fe6c7630e9b6",
+      "size": 708,
+      "normalized_sha256": "ecc9e90ab15269cbd8973e4adee0c66efed552b11280c8a44906fe6c7630e9b6"
     },
     "ohos/sound-native/build-profile.json5": {
       "role": "index",
@@ -238,21 +238,21 @@
     },
     "ohos/sound-native/oh-package.json5": {
       "role": "index",
-      "sha256": "f259abc6cdd49c47388fd81b5b044a152b8755ec9e10d9e93ad4fe703ecda664",
+      "sha256": "b0d2f9c1f1b53dd3cdfcd5405cef96d05d7bcc70010ecf1c792f07aae8c3cf9b",
       "size": 387,
-      "normalized_sha256": "f259abc6cdd49c47388fd81b5b044a152b8755ec9e10d9e93ad4fe703ecda664"
+      "normalized_sha256": "b0d2f9c1f1b53dd3cdfcd5405cef96d05d7bcc70010ecf1c792f07aae8c3cf9b"
     },
     "ohos/sound-native/src/main/ets/SoundModule.ets": {
       "role": "index",
-      "sha256": "32f01212fd4aad15160c0b820bec41ea7797fb023e0098a357f0378737220bb5",
-      "size": 2795,
-      "normalized_sha256": "32f01212fd4aad15160c0b820bec41ea7797fb023e0098a357f0378737220bb5"
+      "sha256": "4c75a4543a71a8a25e5ca3f69a3e7b9f1c58460ccb9051038577f5279758130f",
+      "size": 2697,
+      "normalized_sha256": "4c75a4543a71a8a25e5ca3f69a3e7b9f1c58460ccb9051038577f5279758130f"
     },
     "ohos/sound-native/src/main/ets/SoundPlayer.ets": {
       "role": "index",
-      "sha256": "c2b96d6e97b2ba84fa5ccb6c48a464365405b4308ed21c02106162cd1abcfcb8",
-      "size": 10931,
-      "normalized_sha256": "c2b96d6e97b2ba84fa5ccb6c48a464365405b4308ed21c02106162cd1abcfcb8"
+      "sha256": "4af9cfce210e1c4fb8129b811f6e62ae43e3393ef254c205c1217c9cef7be0c5",
+      "size": 11235,
+      "normalized_sha256": "4af9cfce210e1c4fb8129b811f6e62ae43e3393ef254c205c1217c9cef7be0c5"
     },
     "ohos/sound-native/src/main/module.json5": {
       "role": "index",
@@ -550,9 +550,9 @@
     },
     "verification-har/build-profile.json5": {
       "role": "index",
-      "sha256": "4bdb6b242b16adfc7d072908862f3504bf93019b6bf9ea6d98f2c5261de4214e",
-      "size": 337,
-      "normalized_sha256": "4bdb6b242b16adfc7d072908862f3504bf93019b6bf9ea6d98f2c5261de4214e"
+      "sha256": "0c17263bfa3d62db2fc53db11c46fedeaad428e361f84ba052dc02660e094fa6",
+      "size": 340,
+      "normalized_sha256": "0c17263bfa3d62db2fc53db11c46fedeaad428e361f84ba052dc02660e094fa6"
     },
     "verification-har/consumer/Index.ets": {
       "role": "index",
@@ -634,9 +634,9 @@
     },
     "verification/ohos-behavior.cjs": {
       "role": "index",
-      "sha256": "5c99ba44e8607c89247f81998d4b2d6ffe6ae16d609f6498d72d3a3c13688a2c",
-      "size": 11827,
-      "normalized_sha256": "5c99ba44e8607c89247f81998d4b2d6ffe6ae16d609f6498d72d3a3c13688a2c"
+      "sha256": "5d9107feb29738dde1fdd5fd1b61e975f380f53dda63be0b46a32a19cf67c058",
+      "size": 12372,
+      "normalized_sha256": "5d9107feb29738dde1fdd5fd1b61e975f380f53dda63be0b46a32a19cf67c058"
     }
   },
   "managed_scope": {

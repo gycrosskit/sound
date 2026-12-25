@@ -2,8 +2,15 @@ import { media } from '@kit.MediaKit';
 import { url as urlUtils } from '@kit.ArkTS';
 import { audio } from '@kit.AudioKit';
 import { resourceManager } from '@kit.LocalizationKit';
-import { BusinessError } from '@kit.BasicServicesKit';
+import { deviceInfo, BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+
+// 两个构造入口均隔离宿主后续修改；旧系统不读取或传递 API 19 的音量模式。
+export function copyRendererInfo(info: audio.AudioRendererInfo): audio.AudioRendererInfo {
+  const copy: audio.AudioRendererInfo = { usage: info.usage, rendererFlags: info.rendererFlags, content: info.content };
+  if (deviceInfo.sdkApiVersion >= 19) copy.volumeMode = info.volumeMode;
+  return copy;
+}
 
 /** 状态快照：phase 表示准备/释放状态，remoteUrl 默认空串；不证明播放或下载完成。 */
 export interface SoundState { phase: string; remoteUrl: string; }
@@ -36,8 +43,7 @@ export class SoundPlayer {
     this.resources = resources;
     this.fallbackRawFile = fallbackRawFile;
     this.onState = onState;
-    this.rendererInfo = { usage: rendererInfo.usage, rendererFlags: rendererInfo.rendererFlags,
-      content: rendererInfo.content, volumeMode: rendererInfo.volumeMode };
+    this.rendererInfo = copyRendererInfo(rendererInfo);
     if (fallbackRawFile.trim().length === 0) { throw new Error('A host rawfile is required'); }
   }
 
